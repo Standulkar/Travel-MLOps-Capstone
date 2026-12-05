@@ -22,3 +22,8 @@ mlflow_artifacts/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Apache Airflow generated files
+airflow/logs/
+airflow/config/
+airflow/mlflow_tracking/
