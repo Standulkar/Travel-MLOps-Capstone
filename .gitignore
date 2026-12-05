@@ -1,0 +1,24 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# MLflow local tracking files
+mlruns/
+mlflow_tracking/
+mlflow_artifacts/
+
+# Operating system files
+.DS_Store
+Thumbs.db

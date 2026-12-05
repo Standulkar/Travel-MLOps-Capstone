@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.ipynb_checkpoints/
+mlruns/
+mlflow_tracking/
+mlflow_artifacts/
+
+
+# It prevents unnecessary files, such as your local virtual environment and MLflow tracking data, from entering the Docker build context. This keeps the image build cleaner and reduces unnecessary copying.

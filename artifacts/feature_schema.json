@@ -1,0 +1,23 @@
+{
+    "input_features": [
+        "from",
+        "to",
+        "flightType",
+        "distance",
+        "agency",
+        "year",
+        "month"
+    ],
+    "target": "price",
+    "categorical_features": [
+        "from",
+        "to",
+        "flightType",
+        "agency"
+    ],
+    "numerical_features": [
+        "distance",
+        "year",
+        "month"
+    ]
+}
