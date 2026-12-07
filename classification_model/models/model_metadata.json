@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "scikit_learn": "1.6.1",
+  "joblib": "1.6.0",
+  "classes": [
+    "female",
+    "male"
+  ],
+  "best_params": {
+    "clf__C": "10",
+    "tfidf__ngram_range": "(1, 3)"
+  }
+}
